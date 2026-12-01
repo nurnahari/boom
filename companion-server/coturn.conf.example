@@ -1,0 +1,15 @@
+# Example coturn configuration using HMAC-SHA1 time-limited credentials
+# minted dynamically by companion-server GET /api/turn-credentials.
+listening-port=3478
+tls-listening-port=5349
+fingerprint
+use-auth-secret
+static-auth-secret=replace-with-strong-coturn-static-auth-secret
+realm=turn.your-boom-domain.com
+total-quota=100
+stale-nonce=600
+no-multicast-peers
+no-loopback-peers
+denied-peer-ip=10.0.0.0-10.255.255.255
+denied-peer-ip=172.16.0.0-172.31.255.255
+denied-peer-ip=192.168.0.0-192.168.255.255

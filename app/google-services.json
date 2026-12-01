@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "314212603453",
+    "project_id": "gen-lang-client-0544605191",
+    "storage_bucket": "gen-lang-client-0544605191.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314212603453:android:f533c6b78723ec8724bc54",
+        "android_client_info": {
+          "package_name": "com.aistudio.boomchat.k7m2px"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "314212603453-482fvpv7h4ln80nqudvr27bqo5v781a9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.boomchat.k7m2px",
+            "certificate_hash": "1ff11d1425a9f48d5f4eff406f4328b6551265a5"
+          }
+        },
+        {
+          "client_id": "314212603453-48elv5rkdkfg9gkodmen3rq5t0oe5o7b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmDccQN9hKQy7_9N7UY9ZG8eNR7gAH70w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "314212603453-48elv5rkdkfg9gkodmen3rq5t0oe5o7b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
